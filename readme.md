@@ -12,17 +12,3 @@ Your tasks are:
 4. **Understanding `this`: Message from Home Base**: Inside an object named `spacecraft`, create a method named `receiveMessage` using arrow function syntax. This method should log `"Message received: "` followed by a message it receives as a parameter. Directly call `receiveMessage` within `spacecraft` and observe. Observe and explain the behavior of `this` in this context as a comment.
 
 In the starter code, we left TODOs for you. Those are the places where you will implement the above tasks.
-
-### Starter Code
-
-Download the starter code:
-
-[Starter Code.zip](https://prod-files-secure.s3.us-west-2.amazonaws.com/163f1722-85e9-4a3c-adba-457a91094f00/445d859a-bfb1-42ee-a445-827fad97b1b1/Starter_Code_2.zip)
-
-Happy coding!
-
-### After you complete the exercise, please take a look at our solution:
-
-Download the solution:
-
-[Solution.zip](https://prod-files-secure.s3.us-west-2.amazonaws.com/163f1722-85e9-4a3c-adba-457a91094f00/229cfdd2-900a-42e1-a4cd-97e9e08c3c69/Solution-2_2.zip)
